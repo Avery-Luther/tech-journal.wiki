@@ -1,4 +1,4 @@
-Welcome to the tech-journal wiki!
+Welcome to my tech journal! Here I will wright down what I did for labs, readings, and anything of note for all of my ITS classes at Champlain College.
 # Classes
 * [[SYS140 F22]]
 * [[SEC110 F22]]
