@@ -1,6 +1,8 @@
 Assignment: Week 6 - PC Purchase
 1. Briefly describe the activities you perform frequently on your computer that is important for having a fast and functional system.  The description should be relevant to respond below.
+
 I normally use my computer for, office work, and gaming. With a budget of $1000, I put together a system with components that are both affordable and powerful enough for modern triple-A games at 1080p 60FPS.
+
 2. Complete the table below with your quote.
 
 | Computer Component                                           | Quantity | Price   | Rationale for Component |
