@@ -1,6 +1,6 @@
 Welcome to my tech journal! Here I will write down what I did for labs, readings, and anything of note for all of my ITS classes at Champlain College.
 # Classes
-* [[SYS140 F22]]
+* [SYS140 F22](https://github.com/Avery-Luther/SYS-140/wiki)
 * [[SEC110 F22]]
 * [[NET150 S23]]
 * [SYS255 F23](https://github.com/Avery-Luther/SYS-255/wiki)
