@@ -6,3 +6,4 @@ Welcome to my tech journal! Here I will write down what I did for labs, readings
 * [SYS255 F23](https://github.com/Avery-Luther/SYS-255/wiki)
 * [SYS265 S24](https://github.com/Avery-Luther/SYS-265/wiki)
 # Tools
+* [[Git]]
