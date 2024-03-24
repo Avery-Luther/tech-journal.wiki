@@ -7,6 +7,7 @@ Welcome to my tech journal! Here I will write down what I did for labs, readings
 * [SYS265 S24](https://github.com/Avery-Luther/SYS-265/wiki)
 # Tools
 * [[Windows Server 2019]]
+* [[Powershell]]
 * [[Git]]
 * [[Bash]]
 * [[Ansible]]
