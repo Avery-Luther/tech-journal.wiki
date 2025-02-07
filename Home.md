@@ -11,3 +11,4 @@ Welcome to my tech journal! Here I will write down what I did for labs, readings
 * [[Git]]
 * [[Bash]]
 * [[Ansible]]
+* [[SSH]]
